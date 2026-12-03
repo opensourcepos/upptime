@@ -1,7 +1,7 @@
 url: https://translate.opensourcepos.org
-status: up
-code: 200
-responseTime: 36204
-lastUpdated: 2026-12-02T17:57:14.791Z
+status: down
+code: 502
+responseTime: 292
+lastUpdated: 2026-12-03T19:58:23.168Z
 startTime: 2020-12-28T11:04:14.000Z
 generator: Upptime <https://github.com/upptime/upptime>
