@@ -4,17 +4,17 @@
     "url": "https://demo.opensourcepos.org",
     "icon": "https://icons.duckduckgo.com/ip3/demo.opensourcepos.org.ico",
     "slug": "demo",
-    "status": "up",
+    "status": "down",
     "uptime": "98.46%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "91.72%",
     "uptimeMonth": "95.45%",
     "uptimeYear": "91.68%",
-    "time": 1893,
-    "timeDay": 2048,
-    "timeWeek": 1437,
-    "timeMonth": 1606,
-    "timeYear": 1613,
+    "time": 1891,
+    "timeDay": 986,
+    "timeWeek": 1330,
+    "timeMonth": 1572,
+    "timeYear": 1610,
     "dailyMinutesDown": {
       "2025-12-18": 20,
       "2025-12-20": 17,
@@ -92,7 +92,8 @@
       "2026-12-01": 384,
       "2026-12-08": 301,
       "2026-12-07": 472,
-      "2026-12-13": 834
+      "2026-12-13": 834,
+      "2026-12-16": 0
     }
   },
   {
@@ -100,17 +101,17 @@
     "url": "https://dev.opensourcepos.org",
     "icon": "https://icons.duckduckgo.com/ip3/dev.opensourcepos.org.ico",
     "slug": "dev",
-    "status": "up",
-    "uptime": "93.61%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "93.63%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "91.72%",
     "uptimeMonth": "94.63%",
     "uptimeYear": "84.36%",
-    "time": 1398,
-    "timeDay": 1837,
-    "timeWeek": 1565,
-    "timeMonth": 2064,
-    "timeYear": 1433,
+    "time": 1396,
+    "timeDay": 1005,
+    "timeWeek": 1444,
+    "timeMonth": 2019,
+    "timeYear": 1428,
     "dailyMinutesDown": {
       "2025-12-21": 25,
       "2025-12-28": 684,
@@ -206,7 +207,8 @@
       "2026-12-01": 384,
       "2026-12-08": 301,
       "2026-12-07": 471,
-      "2026-12-13": 834
+      "2026-12-13": 834,
+      "2026-12-16": 0
     }
   },
   {
@@ -221,10 +223,10 @@
     "uptimeMonth": "95.01%",
     "uptimeYear": "91.85%",
     "time": 4769,
-    "timeDay": 1399,
+    "timeDay": 1884,
     "timeWeek": 959,
     "timeMonth": 8759,
-    "timeYear": 4945,
+    "timeYear": 4951,
     "dailyMinutesDown": {
       "2026-04-01": 480,
       "2026-04-02": 1056,
