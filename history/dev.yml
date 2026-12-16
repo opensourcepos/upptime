@@ -1,7 +1,7 @@
 url: https://dev.opensourcepos.org
-status: up
-code: 200
-responseTime: 1532
-lastUpdated: 2026-12-16T10:04:53.656Z
+status: down
+code: 502
+responseTime: 477
+lastUpdated: 2026-12-16T22:41:21.965Z
 startTime: 2020-12-28T11:04:13.000Z
 generator: Upptime <https://github.com/upptime/upptime>
