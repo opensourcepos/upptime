@@ -1,7 +1,7 @@
 url: https://demo.opensourcepos.org
-status: up
-code: 200
-responseTime: 1494
-lastUpdated: 2026-12-16T10:04:52.101Z
+status: down
+code: 502
+responseTime: 477
+lastUpdated: 2026-12-16T22:41:02.050Z
 startTime: 2020-12-28T11:04:11.000Z
 generator: Upptime <https://github.com/upptime/upptime>
