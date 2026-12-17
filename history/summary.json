@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/demo.opensourcepos.org.ico",
     "slug": "demo",
     "status": "down",
-    "uptime": "98.46%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "91.72%",
-    "uptimeMonth": "95.45%",
-    "uptimeYear": "91.68%",
-    "time": 1891,
-    "timeDay": 986,
-    "timeWeek": 1330,
-    "timeMonth": 1572,
-    "timeYear": 1610,
+    "uptime": "98.45%",
+    "uptimeDay": "72.73%",
+    "uptimeWeek": "87.83%",
+    "uptimeMonth": "94.56%",
+    "uptimeYear": "91.61%",
+    "time": 1889,
+    "timeDay": 818,
+    "timeWeek": 1245,
+    "timeMonth": 1547,
+    "timeYear": 1609,
     "dailyMinutesDown": {
       "2025-12-18": 20,
       "2025-12-20": 17,
@@ -93,7 +93,8 @@
       "2026-12-08": 301,
       "2026-12-07": 472,
       "2026-12-13": 834,
-      "2026-12-16": 0
+      "2026-12-17": 314,
+      "2026-12-16": 79
     }
   },
   {
@@ -102,15 +103,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/dev.opensourcepos.org.ico",
     "slug": "dev",
     "status": "down",
-    "uptime": "93.63%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "91.72%",
-    "uptimeMonth": "94.63%",
-    "uptimeYear": "84.36%",
+    "uptime": "93.62%",
+    "uptimeDay": "72.75%",
+    "uptimeWeek": "87.83%",
+    "uptimeMonth": "93.74%",
+    "uptimeYear": "84.29%",
     "time": 1396,
-    "timeDay": 1005,
-    "timeWeek": 1444,
-    "timeMonth": 2019,
+    "timeDay": 832,
+    "timeWeek": 1348,
+    "timeMonth": 1986,
     "timeYear": 1428,
     "dailyMinutesDown": {
       "2025-12-21": 25,
@@ -208,7 +209,8 @@
       "2026-12-08": 301,
       "2026-12-07": 471,
       "2026-12-13": 834,
-      "2026-12-16": 0
+      "2026-12-17": 314,
+      "2026-12-16": 79
     }
   },
   {
@@ -223,9 +225,9 @@
     "uptimeMonth": "95.01%",
     "uptimeYear": "91.85%",
     "time": 4769,
-    "timeDay": 1884,
-    "timeWeek": 959,
-    "timeMonth": 8759,
+    "timeDay": 1294,
+    "timeWeek": 927,
+    "timeMonth": 8761,
     "timeYear": 4951,
     "dailyMinutesDown": {
       "2026-04-01": 480,
