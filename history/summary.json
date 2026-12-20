@@ -4,17 +4,17 @@
     "url": "https://demo.opensourcepos.org",
     "icon": "https://icons.duckduckgo.com/ip3/demo.opensourcepos.org.ico",
     "slug": "demo",
-    "status": "up",
+    "status": "down",
     "uptime": "98.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "78.16%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "78.98%",
     "uptimeMonth": "92.33%",
     "uptimeYear": "91.43%",
     "time": 1893,
-    "timeDay": 2575,
-    "timeWeek": 1328,
-    "timeMonth": 1479,
-    "timeYear": 1608,
+    "timeDay": 1502,
+    "timeWeek": 1330,
+    "timeMonth": 1452,
+    "timeYear": 1605,
     "dailyMinutesDown": {
       "2025-12-21": 53,
       "2025-12-28": 683,
@@ -93,7 +93,8 @@
       "2026-12-13": 834,
       "2026-12-17": 1022,
       "2026-12-16": 79,
-      "2026-12-18": 266
+      "2026-12-18": 266,
+      "2026-12-20": 0
     }
   },
   {
@@ -101,17 +102,17 @@
     "url": "https://dev.opensourcepos.org",
     "icon": "https://icons.duckduckgo.com/ip3/dev.opensourcepos.org.ico",
     "slug": "dev",
-    "status": "up",
+    "status": "down",
     "uptime": "93.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "78.17%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "78.99%",
     "uptimeMonth": "91.51%",
     "uptimeYear": "84.10%",
     "time": 1409,
-    "timeDay": 2880,
-    "timeWeek": 1427,
-    "timeMonth": 1740,
-    "timeYear": 1431,
+    "timeDay": 1642,
+    "timeWeek": 1428,
+    "timeMonth": 1707,
+    "timeYear": 1428,
     "dailyMinutesDown": {
       "2025-12-21": 25,
       "2025-12-28": 684,
@@ -210,7 +211,8 @@
       "2026-12-13": 834,
       "2026-12-17": 1022,
       "2026-12-16": 79,
-      "2026-12-18": 266
+      "2026-12-18": 266,
+      "2026-12-20": 0
     }
   },
   {
@@ -226,7 +228,7 @@
     "uptimeYear": "91.85%",
     "time": 4771,
     "timeDay": 1363,
-    "timeWeek": 1018,
+    "timeWeek": 1067,
     "timeMonth": 9282,
     "timeYear": 4930,
     "dailyMinutesDown": {
